@@ -284,8 +284,8 @@ export const buildMetricsContext = (ipInfo, userAgent) => {
     put('"k_lyts"', "48");
     put('"k_lytk"', '"kg20va`l\\\\\'w8mh.71pdfoqcn[zy365x/\\\\,-4bt9siu=j;r]e"');
     put('"aitd"',  '"available"');
-    put('"stqe"',  "10738184967");
-    put('"stqu"',  "766727");
+    put('"stqe"',  "10737418240");
+    put('"stqu"',  "0");
 
     // --- 187..195 ---
     put('"cpup"', "4");
@@ -303,7 +303,7 @@ export const buildMetricsContext = (ipInfo, userAgent) => {
     put('"fph"',  "748683156");
     put('"sgb"',  '"194793373"');
     put('"sgd"',  '"2022760486"');
-    put('"sgc"',  '"3327307885"');
+    put('"sgc"',  '"417357574"');
     put('"jset"', jsetVal);
     put('"bpc"',  "1");
 
